@@ -1,0 +1,43 @@
+/******************************************************************************
+
+ Student Management System
+
+*******************************************************************************/
+#include <stdio.h>
+#include<string.h>
+
+struct Student {
+    char name[5];//If we say that it is a 4 letter name
+    int roll;
+    char grade;
+};
+
+struct Student a[2];
+int i;
+
+void input(){
+    strcpy(a[0].name,"abcd");
+    a[0].roll=1;
+    a[0].grade='A';
+    
+    strcpy(a[1].name,"defg");
+    a[1].roll=2;
+    a[1].grade='B';
+}
+
+void output(){
+    for(i=0; i<=1; i++){
+        printf("%s\n",a[i].name);
+        printf("%d\n",a[i].roll);
+        printf("%c\n",a[i].grade);
+    }
+}
+
+int main()
+{
+    printf("Student Management System\n");
+    input();
+    output();
+
+    return 0;
+}
